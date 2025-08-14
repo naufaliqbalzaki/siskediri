@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Jadwal Fitting Seragam PE</title>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <link rel="icon" href="assets/img/LOGO.ico" type="image/png" />
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+
+      <!-- HEADER dengan LOGO saja -->
+        <header class="site-header">
+            <div class="container header-content">
+            <img src="assets/img/LOGO.png" alt="Logo Surya Inspirasi" class="logo" />
+            <div class="header-text">
+                <h1>Formulir Jadwal Fitting</h1>
+                <p>Surya Inspirasi Schools</p>
+            </div>
+            </div>
+        </header>
+
+      <!-- === MODAL INFO === -->
+      <div id="infoModal" class="modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="infoTitle">
+        <div class="modal__backdrop"></div>
+        <div class="modal__dialog" role="document">
+          <button class="modal__close" id="modalCloseBtn" aria-label="Tutup">×</button>
+          <h2 id="infoTitle" class="modal__title">INFO JADWAL FITTING</h2>
+          <div class="modal__body">
+            <p>Yth, Bapak / Ibu orang tua</p>
+            <p>
+              Dimohon untuk mengisi dan memilih jadwal fitting seragam PE di bawah ini,
+              untuk fitting menggunakan ukuran seragam asli sebagai acuan produksi.
+            </p>
+            <p>Terima kasih atas permakluman dan kerjasama Bapak / Ibu</p>
+
+            <label class="modal__opt" style="display:block;margin-top:12px">
+              <input type="checkbox" id="dontShowAgain" />
+              Jangan tampilkan lagi
+            </label>
+          </div>
+          <div class="modal__actions">
+            <button class="secondary" id="modalCloseBtn2">Close</button>
+          </div>
+        </div>
+      </div>
+      <!-- === /MODAL INFO === -->
+
+      <div class="content">
+        <!-- PANEL INFORMASI -->
+        <section class="info">
+          <h2>Informasi</h2>
+          <div class="info-content">
+            <p><strong>Yth. Bapak/Ibu Orang Tua,</strong></p>
+            <p>
+              Dimohon untuk <strong>mengisi</strong> dan <strong>memilih jadwal fitting seragam PE</strong> di bawah ini.
+              Fitting akan menggunakan <strong>ukuran seragam asli</strong> sebagai acuan produksi.
+            </p>
+            <p>
+              Terima kasih atas permakluman dan kerjasama Bapak/Ibu.
+            </p>
+          </div>
+        </section>
+
+        <!-- FORM SINGKAT: 6 kolom -->
+        <form id="form" class="form" autocomplete="off">
+          <div class="grid grid-2">
+            <!-- NAMA SISWA -->
+            <div>
+              <label for="namaSiswa">Nama Siswa <span class="req">*</span></label>
+              <input id="namaSiswa" name="namaSiswa" type="text" required placeholder="Nama lengkap siswa" />
+              <div class="error" data-error="namaSiswa"></div>
+            </div>
+
+            <!-- NAMA ORANG TUA -->
+            <div>
+              <label for="namaOrtu">Nama Orang Tua <span class="req">*</span></label>
+              <input id="namaOrtu" name="namaOrtu" type="text" required placeholder="Nama lengkap orang tua/wali" />
+              <div class="error" data-error="namaOrtu"></div>
+            </div>
+
+            <!-- HP/WA -->
+            <div>
+              <label for="hp">Nomor HP/WA <span class="req">*</span></label>
+              <input id="hp" name="hp" type="text" required placeholder="08xxxxxxxxxx" autocomplete="tel" />
+              <div class="hint">Gunakan nomor WhatsApp yang aktif.</div>
+              <div class="error" data-error="hp"></div>
+            </div>
+
+            <!-- LEVEL (STATIC OPTIONS) -->
+            <div>
+              <label for="level">Level Siswa <span class="req">*</span></label>
+              <select id="level" name="level" required>
+                <option value="">Pilih level</option>
+                <option>Nursery 1 ( Paud 1 )</option>
+                <option>Nursery 2 ( Paud 2 )</option>
+                <option>Kindergarten 1 ( TK A )</option>
+                <option>Kindergarten 2 ( TK B )</option>
+                <option>Year 1 ( SD 1 )</option>
+                <option>Year 2 ( SD 2 )</option>
+                <option>Year 3 ( SD 3 )</option>
+                <option>Year 4 ( SD 4 )</option>
+                <option>Year 5 ( SD 5 )</option>
+                <option>Year 6 ( SD 6 )</option>
+                <option>Year 7 ( SMP 1 )</option>
+                <option>Year 8 ( SMP 2 )</option>
+                <option>Year 9 ( SMP 3 )</option>
+              </select>
+              <div class="error" data-error="level"></div>
+            </div>
+
+            <!-- TANGGAL (STATIC CHIPS) -->
+            <div>
+              <label for="tanggal">Jadwal Tersedia (Tanggal) <span class="req">*</span></label>
+              <div id="tanggal-chips" class="chips" role="group" aria-label="Tanggal tersedia">
+                <label class="chip">
+                  <input type="radio" name="tanggal" value="2025-08-19" aria-label="Selasa, 19 Agustus 2025" />
+                  <span data-label="Selasa, 19 Agustus 2025">Selasa, 19 Agustus 2025</span>
+                </label>
+                <label class="chip">
+                  <input type="radio" name="tanggal" value="2025-08-20" aria-label="Rabu, 20 Agustus 2025" />
+                  <span data-label="Rabu, 20 Agustus 2025">Rabu, 20 Agustus 2025</span>
+                </label>
+                <label class="chip">
+                  <input type="radio" name="tanggal" value="2025-08-21" aria-label="Kamis, 21 Agustus 2025" />
+                  <span data-label="Kamis, 21 Agustus 2025">Kamis, 21 Agustus 2025</span>
+                </label>
+                <label class="chip">
+                  <input type="radio" name="tanggal" value="2025-08-22" aria-label="Jum'at, 22 Agustus 2025" />
+                  <span data-label="Jum'at, 22 Agustus 2025">Jum'at, 22 Agustus 2025</span>
+                </label>
+              </div>
+              <div class="error" data-error="tanggal"></div>
+            </div>
+
+            <!-- JAM (STATIC OPTIONS) -->
+            <div>
+              <label for="jam">Jam Tersedia <span class="req">*</span></label>
+              <select id="jam" name="jam" required disabled>
+                <option value="">Pilih tanggal terlebih dahulu</option>
+                <option value="07:10-07:20">07.10 - 07.20</option>
+                <option value="07:20-07:30">07.20 - 07.30</option>
+                <option value="11:40-11:50" data-onlyfor='["Nursery 1 ( Paud 1 )","Nursery 2 ( Paud 2 )"]'>
+                  11.40 - 11.50 (khusus Nursery 1 / Nursery 2)
+                </option>
+                <option value="11:50-12:00" data-onlyfor='["Nursery 1 ( Paud 1 )","Nursery 2 ( Paud 2 )"]'>
+                  11.50 - 12.00 (khusus Nursery 1 / Nursery 2)
+                </option>
+                <option value="12:00-12:10" data-onlyfor='["Nursery 1 ( Paud 1 )","Nursery 2 ( Paud 2 )","Kindergarten 1 ( TK A )"]'>
+                  12.00 - 12.10 (khusus Nursery 1, Nursery 2, Kindergarten 1)
+                </option>
+                <option value="13:50-14:00">13.50 - 14.00</option>
+                <option value="14:00-14:10">14.00 - 14.10</option>
+                <option value="14:10-14:20">14.10 - 14.20</option>
+                <option value="14:20-14:30">14.20 - 14.30</option>
+              </select>
+              <div class="error" data-error="jam"></div>
+            </div>
+          </div>
+
+          <div class="actions">
+            <button type="submit" id="submitBtn">Kirim</button>
+          </div>
+
+          <div class="success" id="success">
+            Terima kasih! Data Anda tersimpan (simulasi). Kami akan menghubungi via WA untuk konfirmasi.
+          </div>
+
+          <input type="hidden" id="tanggalLabelHolder" value="" />
+        </form>
+      </div>
+
+      <div class="footer">© 2025 — Form pendaftaran jadwal fitting seragam PE.</div>
+    </div>
+  </div>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
